@@ -4,9 +4,9 @@
 
 Godot 4.4 Web (Compatibility renderer) build. Landscape, mobile-friendly.
 
-## v0.5 — Five-stage campaign
+## v0.7 — Combat & character overhaul
 
-1. তেঘরিয়া হাই স্কুল — বস টাকলা মুরাদ
+1. তেঘরিয়া হাই স্কুল — বস টাকলা মুরাদ (মোটা, টাক, গোঁফওয়ালা)
 2. আরাকুল পাহাড়ি মন্দির — বস সালমান
 3. একুরিয়া পুরনো শহর — বস সুমন
 4. আইন্টা হ্রদ — বস কাদের
@@ -15,14 +15,18 @@ Godot 4.4 Web (Compatibility renderer) build. Landscape, mobile-friendly.
 ৩ডি লবিতে ৪ নায়ক (২ মেয়ে, ২ ছেলে) থেকে বেছে নাও, ঢেউ শেষ করে
 লাল বীকনে গিয়ে বসকে হারাও — পরের স্টেজ লোড হবে।
 
+## v0.7-এ নতুন
+
+- ঘুষি কম্বো, কিক, ফ্লাইং কিক, গ্রাউন্ড স্ল্যাম
+- স্পেশাল সবসময় ব্যবহারযোগ্য (কুলডাউন), রেজ জমলে ডাবল ড্যামেজ
+- পিস্তল (১২ গুলি, হাতে দৃশ্যমান, ট্রেসার), কাতানা, মেডকিট ইনভেন্টরি
+- বসের ঘাঁটিতে ভাঙা যায় এমন সাপ্লাই ড্রাম ও পিকআপ
+- প্রসিডিউরাল পোশাক: শার্ট-প্যান্ট, সালোয়ার-কামিজ, শাড়ি, কুর্তা, লুঙ্গি
+- র‍্যান্ডম গুণ্ডা: হাত, ছুরি, রড বা পিস্তল নিয়ে লড়ে
+- নতুন শব্দ: ঘুষি, কিক, স্ল্যাম, গানশট, কাতানা, চিৎকার, আঘাত
+
 ## Controls
 
-- Move: A/D or ←/→ (W/S for depth)
-- Attack: J · Heavy: K · Special: L · Jump: Space
-- Mobile: on-screen ◀ ▶ / লাফ / J K L
-- Lobby: tap a hero card, then “▶ খেলা শুরু”
-
-## Build
-
-Source is private. This repo contains only the exported web artifact.
-First load downloads ~88 MB (PCK + WASM), then the browser caches it.
+- Move: A/D or ←/→ (W/S for depth), or the on-screen joystick
+- Punch: J, Kick: K, Slam: I, Special: L, Medkit: H, Jump: Space
+- Touch buttons: ঘুষি / কিক / স্ল্যাম / স্পেশাল / মেড / লাফ
