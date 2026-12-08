@@ -4,6 +4,13 @@
 
 Godot 4.4 Web (Compatibility renderer) build. Landscape, mobile-friendly.
 
+## v0.8 — Sketchfab characters
+
+- নায়করা এখন Sketchfab রিগড মডেল: শাড়ি-পরা নারী ও ধুতি-পরা পুরুষ
+- লবির টার্নটেবলে আসল ৩ডি ক্যারেক্টার দেখা যায় এবং সিলেক্ট করলে বদলায়
+- হাতে গান/কাতানা বসলেও দেখা যায়; কিক, স্ল্যাম, শুট, স্ল্যাশ পোজ নতুন করে বসানো
+- ক্রেডিট: Indian Man In Dhoti (anandmohan662, CC BY 4.0), Indian Woman in Saree (Nodeaxis Interactive)
+
 ## v0.7.1 — Lobby fix
 
 - লবিতে ক্যারেক্টার আবার দেখা যাচ্ছে (v0.7-এ খালি টার্নটেবল বাগ)
