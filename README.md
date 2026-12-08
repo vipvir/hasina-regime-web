@@ -4,6 +4,11 @@
 
 Godot 4.4 Web (Compatibility renderer) build. Landscape, mobile-friendly.
 
+## v0.7.1 — Lobby fix
+
+- লবিতে ক্যারেক্টার আবার দেখা যাচ্ছে (v0.7-এ খালি টার্নটেবল বাগ)
+- চাইলে রোস্টারে GLB মডেল দিলে লবি ও গেম দুটোতেই সেটা ব্যবহার হবে
+
 ## v0.7 — Combat & character overhaul
 
 1. তেঘরিয়া হাই স্কুল — বস টাকলা মুরাদ (মোটা, টাক, গোঁফওয়ালা)
